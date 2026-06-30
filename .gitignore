@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+env/
+.env
+
+# Environment/Local Secrets
+.flaskenv
+.secrets
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# IDE/Editor Settings
+.vscode/
+.idea/
+
+# Frontend Build
+frontend/dist/
