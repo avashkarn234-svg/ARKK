@@ -20,3 +20,4 @@ Thumbs.db
 
 # Frontend Build
 frontend/dist/
+node_modules/
